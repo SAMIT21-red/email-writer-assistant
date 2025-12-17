@@ -1,0 +1,14 @@
+.ai-reply-btn {
+  margin-left: 8px;
+  padding: 6px 10px;
+  background-color: #1a73e8;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.ai-reply-btn:hover {
+  background-color: #1558b0;
+}
