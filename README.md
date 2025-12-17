@@ -40,4 +40,7 @@ Google Gemini API
 ↓
 Generated Reply
 
----
+---👨‍💻 Author
+
+Samit Dubey
+Java | Spring Boot | Full Stack | AI Integrations
